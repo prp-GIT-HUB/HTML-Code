@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav Patil | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Portfolio 1.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PRANAV.P</div>
+        <div class="nav-links">
+            <a href="https://www.linkedin.com/in/pranav-patil-9aa541395" target="_blank">LinkedIn</a>
+            <a href="https://github.com/prp-GIT-HUB" target="_blank">GitHub</a>
+            <a href="https://leetcode.com/profile/" target="_blank">LeetCode</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="photo-box">
+            <img src="Photo.png" alt="Pranav Patil" class="my-photo">
+        </div>
+        <div class="badge">FY B.Tech Computer Engineering | MITAOE</div>
+        <h1>Pranav Rajendra <span class="blue-text">Patil</span></h1>
+        <p class="hero-desc">Learning by Doing. Continuously improving my skills through practice, logic, and real-world projects.</p>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Elite Recognition</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>ISRO Space Odyssey</h3>
+                <p>Selected among Top 60 students in Maharashtra. Visited IIT Gandhinagar & ISRO.</p>
+                <a href="https://drive.google.com/file/d/1VFrSl27Jk-B9rsiR7F9Ra8RA1xf6e5H0/view?usp=drivesdk" target="_blank" class="btn">View Press Clip</a>
+            </div>
+            <div class="card">
+                <h3>IYMC Silver Honour</h3>
+                <p>Ranked in the Top 5% Globally in the International Youth Math Challenge.</p>
+                <a href="https://drive.google.com/file/d/1fXVZUJZmbVHR5ehl6IWYip-M7te015bx/view?usp=drivesdk" target="_blank" class="btn">View Certificate</a>
+            </div>
+            <div class="card">
+                <h3>JNV Selection</h3>
+                <p>One of only 2 students selected from the entire city for JNV Bhusawal.</p>
+                <a href="https://drive.google.com/file/d/1VUQvO7ehdCKueLtKwN41py-mPzzkwIpn/view?usp=drivesdk" target="_blank" class="btn">View Result</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Academic Vault</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h4>Entrance Exams (95.75)</h4>
+                <p>JEE & CET Percentile</p>
+                <div class="button-group">
+                    <a href="https://drive.google.com/file/d/1lYTp7AuElwwzpdLk0F-yfJAOxzC0HoQn/view?usp=drivesdk" target="_blank" class="btn-outline">CET Marksheet</a>
+                    <a href="https://drive.google.com/file/d/1TN0xlsSZereaz-k4neFi_2fbogbXIAWr/view?usp=drivesdk" target="_blank" class="btn-outline">JEE Marksheet</a>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Board Results</h4>
+                <p>Consistency in Academics</p>
+                <div class="button-group">
+                    <a href="https://drive.google.com/file/d/1Z7jCoot0CsV0QitmqESjFynJBXwR6Bpq/view?usp=drivesdk" target="_blank" class="btn-outline">12th (80.33%)</a>
+                    <a href="https://drive.google.com/file/d/1RKdMd38OUvftKwKbK1eCth2CSZx4kjM6/view?usp=drivesdk" target="_blank" class="btn-outline">10th (85%)</a>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Current Standing</h4>
+                <p>Engineering Semester 1</p>
+                <div class="button-group">
+                    <span class="btn-green">8.65 CGPA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Technical Certifications</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>C Language Mastery</h3>
+                <p>Completed comprehensive training in C programming concepts and logic building.</p>
+                <a href="https://drive.google.com/file/d/16HAoLZO1wIlQKfE1DEtWvxE9P2VuBwln/view?usp=drivesdk" target="_blank" class="btn">View Certificate</a>
+            </div>
+            <div class="card">
+                <h3>Algo Vedas</h3>
+                <p>Achievement for proficiency in algorithmic problem-solving and coding logic.</p>
+                <a href="https://drive.google.com/file/d/1U5OxDg_GyO200foUDGCkg2wFgcDF7RkG/view?usp=drivesdk" target="_blank" class="btn">View Certificate</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Projects & Logic</h2>
+
+        <div class="card" style="margin-bottom: 30px;">
+            <div class="flex-header">
+                <div>
+                    <h3 style="margin: 0; font-size: 1.5rem;">Income Tax Calculator</h3>
+                    <p style="color: #0ea5e9; margin: 5px 0 0 0; font-weight: bold;">Language: C</p>
+                </div>
+                <button onclick="copyCode()" class="btn-copy">Copy Source Code</button>
+            </div>
+            <div class="code-window">
+<pre id="taxCode" class="code-font">
+#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+#define DATA 100
+
+int main() {
+    char names[DATA][50];
+    char gender[DATA][10];
+    int age[DATA];
+    float income[DATA], tax[DATA];
+    int numUsers, i;
+
+    printf("....Income Tax Calculator....\n");
+    printf("Enter number of users = ");
+    scanf("%d", &numUsers);
+
+    for (i = 0; i &lt; numUsers; i++) {
+        printf("\n....User %d Details....\n", i + 1);
+        printf("Enter name = ");
+        scanf(" %[^\n]", names[i]);
+
+        printf("Enter gender (Male/Female) = ");
+        scanf("%s", gender[i]);
+
+        printf("Enter age = ");
+        scanf("%d", &age[i]);
+
+        printf("Enter annual income (in Rs) = ");
+        scanf("%f", &income[i]);
+
+        tax[i] = 0.0;
+
+        if (age[i] &gt;= 60) {
+            if (income[i] &lt;= 350000) tax[i] = 0;
+            else if (income[i] &lt;= 545000) tax[i] = (income[i] - 350000) * 0.075;
+            else if (income[i] &lt;= 1120000) tax[i] = 7000 + (income[i] - 440000) * 0.035;
+            else tax[i] = 11500 + (income[i] - 950000) * 0.05;
+        } else {
+            if (income[i] &lt;= 300000) tax[i] = 0;
+            else if (income[i] &lt;= 600000) tax[i] = (income[i] - 290000) * 0.075;
+            else if (income[i] &lt;= 1200000) tax[i] = 12500 + (income[i] - 550000) * 0.035;
+            else tax[i] = 113000 + (income[i] - 900000) * 0.05;
+        }
+
+        switch (gender[i][0]) {
+            case 'M': case 'm': printf("Hello Mr. %s!\n", names[i]); break;
+            case 'F': case 'f': printf("Hello Ms. %s!\n", names[i]); break;
+            default: printf("Hello %s!\n", names[i]);
+        }
+
+        if (tax[i] == 0) {
+            printf("No tax applicable.\n");
+            continue;
+        }
+        if (tax[i] &gt; 1000000) {
+            printf("Warning = Extremely high tax amount!\n");
+            break;
+        }
+        printf("Calculated Tax = Rs. %.2f\n", tax[i]);
+    }
+    return 0;
+}
+</pre>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Tile Cost Calculator</h3>
+                <p>Developed using LINUX environment for calculating floor tiling costs based on area and material rates.</p>
+                <a href="https://drive.google.com/file/d/1F9aI-Ta4o3QN5rxhVckWXcuXLYT-a85E/view?usp=drivesdk" target="_blank" class="btn">Download Script</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-container">
+        <h2 class="section-title">Beyond Academics</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3 style="color: #0ea5e9;">Skills & Tech</h3>
+                <p><strong>Languages:</strong> C, Python, Java.</p>
+                <p><strong>Technologies:</strong> Web Tech (HTML/CSS), Cloud Networking, Linux.</p>
+                <p><strong>Foreign Language:</strong> Basic Japanese (JLPT N5).</p>
+            </div>
+            <div class="card">
+                <h3 style="color: #f59e0b;">Awards & Honors</h3>
+                <p>Won multiple medals and cash prizes in various Olympiads, Science Exhibitions, and competitive exams at both school and state levels.</p>
+            </div>
+            <div class="card">
+                <h3 style="color: #10b981;">Personal Profile</h3>
+                <p><strong>Hobbies:</strong> Playing Cricket & Badminton.</p>
+                <p><strong>Current Res:</strong> Near MITAOE, Alandi, Pune.</p>
+                <p><strong>Hometown:</strong> Chalisgaon, Jalgaon District.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>
+            Email: <span style="color: #0ea5e9; font-weight: 600;">pranavrpatil.2008@gmail.com</span> |
+            Phone: <span style="color: #0ea5e9; font-weight: 600;">+91 7823892546</span>
+        </p>
+        <p style="margin-top: 15px; font-weight: 600;">
+            Address: <span style="color: #0ea5e9;">Dehu Phata, Alandi, Pune</span>
+        </p>
+    </footer>
+
+    <script>
+        function copyCode() {
+            const code = document.getElementById('taxCode').innerText;
+            navigator.clipboard.writeText(code);
+            alert("C Code copied to clipboard!");
+        }
+    </script>
+</body>
+</html>
